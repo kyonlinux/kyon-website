@@ -165,6 +165,34 @@ section .subtitle{
   margin:0 clamp(2rem,5vw,4rem);
 }
 
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1rem;
+  align-items:start;
+}
+.feature-card{
+  border:1px solid rgba(74,168,216,.12);
+  border-radius:8px;
+  background:rgba(15,36,56,.4);
+  padding:clamp(1.5rem,3vw,2rem);
+}
+.feature-card h3{
+  color:#e8f4f8;font-size:1.1rem;font-weight:600;
+  margin-bottom:1rem;
+}
+.feature-status{
+  display:block;color:#5a7a8e;font-size:.85rem;
+  font-style:italic;margin:-.5rem 0 1rem;
+}
+.feature-card p{
+  color:#8faabe;font-size:.9rem;line-height:1.7;
+  overflow-wrap:anywhere;
+}
+.feature-card p + p{margin-top:1rem}
+.feature-card strong{color:#c8d6e5;font-weight:600}
+.feature-card .btn{margin-top:1.5rem;padding:10px 20px;font-size:.8rem}
+
 .gallery-carousel{position:relative;overflow:hidden;border-radius:8px;border:1px solid rgba(74,168,216,.1)}
 .gallery-track{display:flex;transition:transform .4s ease}
 .gallery-slide{flex:0 0 100%;position:relative}
@@ -279,6 +307,7 @@ footer a:hover{color:#4aa8d8}
   .hero-image img{width:200px}
   nav{gap:1rem}
   nav a{font-size:.8rem}
+  .features-grid{grid-template-columns:1fr}
   .gallery-slide img{height:250px}
 }
 @media(prefers-reduced-motion:reduce){
@@ -298,6 +327,7 @@ footer a:hover{color:#4aa8d8}
     <a href="https://github.com/kyonlinux/nya" target="_blank">nya</a>
     <a href="https://www.reddit.com/r/kyonlinux/" target="_blank">reddit</a>
     <a href="#home">Hakkında</a>
+    <a href="#features">Özellikler</a>
     <a href="#gallery">Galeri</a>
     <a href="#wiki">Viki</a>
     <a href="#credits">Katkılar</a>
@@ -345,6 +375,33 @@ footer a:hover{color:#4aa8d8}
   </div>
   </div>
 </section>
+
+<section id="features">
+  <h2>linux dağıtımım (kyonlinux) &amp; özellikleri :3</h2>
+  <p class="subtitle">kendi işletim sistemi projem hakkında her şey</p>
+  <div class="features-grid">
+    <article class="feature-card">
+      <h3>kyon linux genel bakış</h3>
+      <p><strong>kyon linux</strong>, özenle oluşturulmuş, özel <strong>nya</strong> paket yöneticisi, init seçenekleri ve güzel, hafif bir kullanıcı deneyimi sunan bağımsız bir arch tabanlı dağıtımdır. Denemek için resmi depoya ve indirmelere göz at</p>
+      <p>birçok özelleştirilebilir seçenekle <strong>GUI</strong> kurulumu</p>
+      <a class="btn" href="https://kyonlinux.github.io/kyon-website/" target="_blank">işte website :3</a>
+    </article>
+    <article class="feature-card">
+      <h3>kyonDE</h3>
+      <span class="feature-status">şu anda yoğun geliştirme aşamasında</span>
+      <p><strong>Rust</strong> ile <strong>Smithay</strong> kullanılarak yazılmış alpha bir <strong>wayland</strong> compositor ve yine <strong>Rust</strong> ile yazılmış kendi kabuğuyla</p>
+      <p><strong>Lua</strong> yapılandırması, yeni başlayanlar için dostane ayarlar uygulaması, optimizasyonlar ve tam özelleştirilebilirlik</p>
+    </article>
+    <article class="feature-card">
+      <h3>nya paket yöneticisi</h3>
+      <p><strong>nya</strong> paket yöneticisi, <strong>yay</strong> ve <strong>pacman</strong>'ı tamamen değiştirmek için burada. Pacman bana hiçbir zaman eksiksiz gelmedi ve AUR'dan paket almak için bir AUR yardımcısına ihtiyaç duymak anlamsız geldi... o yüzden kendi paket yöneticimi yaptım! <strong>nya</strong> bir TON özellikle geliyor ve hâlâ pacman'dan daha hafif :3</p>
+      <p><strong>nya</strong>; <strong>pacman depolarını</strong>, <strong>arch user repository</strong>'yi, kendi tarif sistemi olan <strong>nya-hosts</strong>'u, <strong>nix</strong>'i ve son olarak <strong>flatpak</strong>'ı destekliyor. Amacı her şeyi tek bir paket yöneticisinde birleştirmek ve kullanımı da oldukça kolay!</p>
+      <a class="btn" href="https://github.com/kyonlinux/nya" target="_blank">işte github repo :3</a>
+    </article>
+  </div>
+</section>
+
+<hr class="divider">
 
 <section id="gallery">
   <h2>galeri</h2>

@@ -152,6 +152,34 @@ section .subtitle{
   margin:0 clamp(2rem,5vw,4rem);
 }
 
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1rem;
+  align-items:start;
+}
+.feature-card{
+  border:1px solid rgba(74,168,216,.12);
+  border-radius:8px;
+  background:rgba(15,36,56,.4);
+  padding:clamp(1.5rem,3vw,2rem);
+}
+.feature-card h3{
+  color:#e8f4f8;font-size:1.1rem;font-weight:600;
+  margin-bottom:1rem;
+}
+.feature-status{
+  display:block;color:#5a7a8e;font-size:.85rem;
+  font-style:italic;margin:-.5rem 0 1rem;
+}
+.feature-card p{
+  color:#8faabe;font-size:.9rem;line-height:1.7;
+  overflow-wrap:anywhere;
+}
+.feature-card p + p{margin-top:1rem}
+.feature-card strong{color:#c8d6e5;font-weight:600}
+.feature-card .btn{margin-top:1.5rem;padding:10px 20px;font-size:.8rem}
+
 .gallery-carousel{position:relative;overflow:hidden;border-radius:8px;border:1px solid rgba(74,168,216,.1)}
 .gallery-track{display:flex;transition:transform .4s ease}
 .gallery-slide{flex:0 0 100%;position:relative}
@@ -266,6 +294,7 @@ footer a:hover{color:#4aa8d8}
   .hero-image img{width:200px}
   nav{gap:1rem}
   nav a{font-size:.8rem}
+  .features-grid{grid-template-columns:1fr}
   .gallery-slide img{height:250px}
 }
 @media(prefers-reduced-motion:reduce){

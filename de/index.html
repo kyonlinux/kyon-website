@@ -55,8 +55,8 @@ nav a:hover{color:#4aa8d8}
 nav a.active{color:#4aa8d8}
 
 .hero{
-  min-height:100vh;
   padding-top:64px;
+  padding-bottom:1rem;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -165,6 +165,7 @@ section .subtitle{
   margin:0 clamp(2rem,5vw,4rem);
 }
 
+#features{padding-top:clamp(2rem,5vw,3rem)}
 .features-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -183,15 +184,13 @@ section .subtitle{
 }
 .feature-status{
   display:block;color:#5a7a8e;font-size:.85rem;
-  font-style:italic;margin:-.5rem 0 1rem;
+  margin:-.5rem 0 1rem;
 }
 .feature-card p{
   color:#8faabe;font-size:.9rem;line-height:1.7;
   overflow-wrap:anywhere;
 }
 .feature-card p + p{margin-top:1rem}
-.feature-card strong{color:#c8d6e5;font-weight:600}
-.feature-card .btn{margin-top:1.5rem;padding:10px 20px;font-size:.8rem}
 
 .gallery-carousel{position:relative;overflow:hidden;border-radius:8px;border:1px solid rgba(74,168,216,.1)}
 .gallery-track{display:flex;transition:transform .4s ease}
@@ -377,26 +376,23 @@ footer a:hover{color:#4aa8d8}
 </section>
 
 <section id="features">
-  <h2>meine linux-distro (kyonlinux) &amp; ihre funktionen :3</h2>
-  <p class="subtitle">alles über mein eigenes betriebsystem-projekt</p>
+  <h2>kyonlinux &amp; seine funktionen :3</h2>
   <div class="features-grid">
     <article class="feature-card">
       <h3>kyon linux überblick</h3>
-      <p><strong>kyon linux</strong> ist eine unabhängige arch-basierte Distribution, die mit Sorgfalt erstellt wurde und den eigenen <strong>nya</strong>-Paketmanager, Init-Optionen und ein schönes, leichtgewichtiges Benutzererlebnis bietet. Schau dir das offizielle Repository und die Downloads an, um es auszuprobieren</p>
-      <p><strong>GUI</strong>-Installation mit vielen anpassbaren Optionen</p>
-      <a class="btn" href="https://kyonlinux.github.io/kyon-website/" target="_blank">hier ist die website :3</a>
+      <p>kyon linux ist eine unabhängige arch-basierte Distribution, die mit Sorgfalt erstellt wurde und den eigenen nya-Paketmanager, Init-Optionen und ein schönes, leichtgewichtiges Benutzererlebnis bietet. Schau dir das offizielle Repository und die Downloads an, um es auszuprobieren</p>
+      <p>GUI-Installation mit vielen anpassbaren Optionen</p>
     </article>
     <article class="feature-card">
       <h3>kyonDE</h3>
       <span class="feature-status">befindet sich in intensiver Entwicklung</span>
-      <p>ein alpha-<strong>wayland</strong>-Compositor, in <strong>Rust</strong> mit <strong>Smithay</strong> geschrieben, mit einer eigenen Shell, ebenfalls in <strong>Rust</strong></p>
-      <p><strong>Lua</strong>-Konfiguration, eine anfängerfreundliche Einstellungs-App, Optimierungen und volle Anpassbarkeit</p>
+      <p>ein alpha-wayland-Compositor, in Rust mit Smithay geschrieben, mit einer eigenen Shell, ebenfalls in Rust</p>
+      <p>Lua-Konfiguration, eine anfängerfreundliche Einstellungs-App, Optimierungen und volle Anpassbarkeit</p>
     </article>
     <article class="feature-card">
       <h3>nya-paketmanager</h3>
-      <p><strong>nya</strong> ist hier, um <strong>yay</strong> und <strong>pacman</strong> von Grund auf zu ersetzen. Pacman war aus meiner Sicht nie vollständig, und einen AUR-Helper nur für Pakete aus dem AUR zu brauchen schien sinnlos... also habe ich einfach meinen eigenen gemacht! <strong>nya</strong> kommt mit einer TONNE von Funktionen und ist immer noch leichter als pacman :3</p>
-      <p><strong>nya</strong> unterstützt <strong>pacman-Repos</strong>, das <strong>arch user repository</strong>, sein eigenes Rezept-System namens <strong>nya-hosts</strong>, <strong>nix</strong> und last but not least <strong>flatpak</strong>. Seine Aufgabe ist es, alles in einem Paketmanager zu vereinen, und er ist auch ziemlich einfach zu bedienen!</p>
-      <a class="btn" href="https://github.com/kyonlinux/nya" target="_blank">hier ist das github-repo :3</a>
+      <p>nya ist hier, um yay und pacman von Grund auf zu ersetzen. Pacman war aus meiner Sicht nie vollständig, und einen AUR-Helper nur für Pakete aus dem AUR zu brauchen schien sinnlos... also habe ich einfach meinen eigenen gemacht! nya kommt mit einer TONNE von Funktionen und ist immer noch leichter als pacman :3</p>
+      <p>nya unterstützt pacman-Repos, das arch user repository, sein eigenes Rezept-System namens nya-hosts, nix und last but not least flatpak. Seine Aufgabe ist es, alles in einem Paketmanager zu vereinen, und er ist auch ziemlich einfach zu bedienen!</p>
     </article>
   </div>
 </section>

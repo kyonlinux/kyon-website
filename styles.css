@@ -41,8 +41,8 @@ nav a:hover{color:#4aa8d8}
 nav a.active{color:#4aa8d8}
 
 .hero{
-  min-height:100vh;
   padding-top:64px;
+  padding-bottom:1rem;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -152,6 +152,7 @@ section .subtitle{
   margin:0 clamp(2rem,5vw,4rem);
 }
 
+#features{padding-top:clamp(2rem,5vw,3rem)}
 .features-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -170,15 +171,13 @@ section .subtitle{
 }
 .feature-status{
   display:block;color:#5a7a8e;font-size:.85rem;
-  font-style:italic;margin:-.5rem 0 1rem;
+  margin:-.5rem 0 1rem;
 }
 .feature-card p{
   color:#8faabe;font-size:.9rem;line-height:1.7;
   overflow-wrap:anywhere;
 }
 .feature-card p + p{margin-top:1rem}
-.feature-card strong{color:#c8d6e5;font-weight:600}
-.feature-card .btn{margin-top:1.5rem;padding:10px 20px;font-size:.8rem}
 
 .gallery-carousel{position:relative;overflow:hidden;border-radius:8px;border:1px solid rgba(74,168,216,.1)}
 .gallery-track{display:flex;transition:transform .4s ease}
